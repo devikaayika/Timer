@@ -1,0 +1,49 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width:100%;
+    height:100vh;
+    display:flex;
+    background:linear-gradient(270deg,rgb(154, 180, 188));
+    background-size: 600% 600%;
+    animation:bgMove 10s ease infinite;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container{
+    width:230px;
+    background-color: white;
+    border-radius:10px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding:30px;
+    font-size: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.colon{
+    color: red;
+    animation: blink 1s infinite;
+}
+
+
+@keyframes blink {
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
